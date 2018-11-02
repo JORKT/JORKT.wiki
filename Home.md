@@ -9,4 +9,5 @@ This product is user-friendly and portable.
 We are developing a Virtual Reality experience promoting the finger mouse. In which you will be able to try out the product in a virtual space, performing gestures and discovering its functionalities.
 
 [See the Project Requirements](https://github.com/JORKT/JORKT/wiki/Project-Requirements)
+
 [Prototypes and Designs](https://github.com/JORKT/JORKT/wiki/Prototyping-and-Design-Conception)
