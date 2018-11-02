@@ -26,7 +26,7 @@ The following is a list of requirements for the project.
 |Designer Specifications|
 |-----------------------|
 |1. Development of a UI|
-|2. Information about the product|
+|2. Information about the product - Selling points|
 |3. Different gestures|
 |4. Create layout of virtual room|
 |5. Controls of the game|
