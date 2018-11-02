@@ -22,3 +22,11 @@ The following is a list of requirements for the project.
 |4. Compatible with Oculus Rift VR headset|
 |5. Script interactions and information pop-ups, triggered by user input|
 |6. Match in game gestures to user input|
+
+|Designer Specifications|
+|-----------------------|
+|1. Development of a UI|
+|2. Information about the product|
+|3. Different gestures|
+|4. Create layout of virtual room|
+|5. Controls of the game|
