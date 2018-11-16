@@ -8,6 +8,7 @@ This page will contain all development designs and prototype examples.
 ## Designs
 
 ## Storyboard
+![Image of storyboard](https://github.com/JORKT/JORKT/blob/master/20181103_165559.jpg)
 
 ## Methods
 Using unity Render Textures to simulate computer screen
