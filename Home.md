@@ -11,3 +11,5 @@ We are developing a Virtual Reality experience promoting the finger mouse. In wh
 [See the Project Requirements](https://github.com/JORKT/JORKT/wiki/Project-Requirements)
 
 [Prototypes and Designs](https://github.com/JORKT/JORKT/wiki/Prototyping-and-Design-Conception)
+
+[SWOT Analysis](https://github.com/JORKT/JORKT/wiki/Prototyping-and-Design-Conception)
