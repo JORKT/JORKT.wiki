@@ -6,14 +6,14 @@ SWOT Matrix
 |Unique|Product Latency|
 |Aimed at casual use- wider market|Small team, limited resources|
 |No surface limitation|Learning Curve|
-|Portable|
-|Simplicity of use|
-|Lower Price range|
+|Portable|New brand|
+|Simplicity of use|New Technology|
+|Lower Price range|No third-party support|
 |Fast charging with USB-C|
 
 
 |Opportunities|Threats|
 |-------------|-------|
-|Bluetooth culture|New Brand|
-|VR becoming more common|New Technology|
+|Bluetooth culture||
+|VR becoming more common||
 ||No third-party support|
