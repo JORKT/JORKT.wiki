@@ -9,6 +9,7 @@ SWOT Matrix
 |Portable|
 |Simplicity of use|
 |Lower Price range|
+|Fast charging with USB-C|
 
 
 |Opportunities|Threats|
