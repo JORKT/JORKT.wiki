@@ -3,7 +3,7 @@ SWOT Matrix
 
 |Strengths|Weaknesses|
 |---------|----------|
-|Unique|Product Latency|
+|Unique use functionality|Product Latency|
 |Aimed at casual use- wider market|Small team, limited resources|
 |No surface limitation|Learning Curve|
 |Portable|New brand|
