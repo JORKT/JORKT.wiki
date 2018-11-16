@@ -16,4 +16,4 @@ SWOT Matrix
 |-------------|-------|
 |Bluetooth culture||
 |VR becoming more common||
-||No third-party support|
+|||
