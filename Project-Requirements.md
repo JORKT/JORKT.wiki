@@ -11,6 +11,7 @@ The following is a list of requirements for the project.
 |Artefact will run on modern operating system (Windows 10)|Must|
 |Artefact should have sound|Should|
 |Artefact must include animations that represent the product's gestures|Should|
+|The demo will not run on android or iOS |Will not|
 
 # Specifications delegated to roles
 
