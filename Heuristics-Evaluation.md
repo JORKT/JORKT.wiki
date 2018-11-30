@@ -27,24 +27,24 @@ Development of a UI
 
 •	**Requirement assessed:**
 Product must be 3D modelled
-**Rating: ** Major usability problem
+**Rating:** Major usability problem
 **Recommendation:** 
 The demo will be developed in 3D as it is based on virtual reality. 3-D will add aesthetics to the game and correct colour pallets and combinations is advised for artists to make the game aesthetically pleasing to the user’s eye.
 
 
 
 # 4 - Provide immediate feedback for user actions
-•	**Requirement assessed: **
+•	**Requirement assessed:**
 Create possible gestures and line them up with what they do in game
 **Rating:** Minor usability problem
 **Recommendation:** Will use existing gestures that users are familiar with in the real world.
 
 •	Requirement assessed:
 Artefact should have implemented sound
-**Rating: ** Minor usability problem – users should know that an interaction has taken place.
+**Rating:** Minor usability problem – users should know that an interaction has taken place.
 **Recommendation:** Provide a set sound list specific to whatever interaction the user does. An alternative to sound would be a clicked indicator (when the virtual reality hand touches an interact-able object, a glow will highlight the object to indicate to the user it has been pressed)
 
-•	**Requirement assessed: **
+•	**Requirement assessed:**
 During the demo, use of virtual controller must be precise
 **Rating:** Major usability problem – slight changes in the movement of the motion may conflict with other gestures
 **Recommendation:**
