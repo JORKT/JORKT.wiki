@@ -4,7 +4,7 @@ This page will contain all development designs and prototype examples.
 ## [InVision Prototype](https://invis.io/PNOX1JY2QVF)
 
 [![Screenshot of InVision Prototype](https://github.com/JORKT/JORKT/blob/master/protoThumb.jpg)](https://invis.io/PNOX1JY2QVF)
-An interactive play-through of what users may experience during the demo.
+An interactive play-through prototype of what users may experience during the demo.
 
 ## Designs
 ### Modelling
