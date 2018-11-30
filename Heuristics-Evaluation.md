@@ -1,7 +1,7 @@
 ### 1 – Match between system and the real world
 •	**Requirement assessed: **
 UI must make sense for the user to progress
-**Rating:** Minor usability problem – icons that may not be recognisable to the user at first glance
+**Rating:** Minor usability problem – icons that may not be recognisable to the user at first glance.
 **Recommendation:**
 Additional text added of what the icon is next or below it so that users know what the interaction will lead to
 
