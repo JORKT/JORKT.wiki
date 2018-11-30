@@ -20,7 +20,7 @@ View and experience gesture-controlled mouse in Virtual Reality
 **Recommendation:** Users who do not know the different gesture commands (e.g. swipe up motion will generally scroll down on a page/app menu), a page of controls and gestures will be added in the menu options/help section, also different gesture tips will pop up during gameplay.
 
 
-# 3 - Provide immediate feedback for user actions
+## 3 - Provide immediate feedback for user actions
 •	**Requirement assessed:**
 Create possible gestures and line them up with what they do in game
 **Rating:** Minor usability problem
