@@ -37,6 +37,7 @@ During the demo, use of virtual controller must be precise
 **Recommendation:**
 More than one of the same gesture should be created (same gesture path but widens the motion) to minimise the chances of outputting the wrong motion gesture.
 
+
 Name: Kaisei Fukaya
 
 ## Match between system and the real world
