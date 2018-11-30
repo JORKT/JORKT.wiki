@@ -1,6 +1,6 @@
 # Heuristic Analysis
 
-Name: Joshua Pagador 
+**Name: Joshua Pagador **
 
 ## Match between system and the real world
 •	**Requirement assessed:**
@@ -40,7 +40,7 @@ During the demo, use of virtual controller must be precise
 More than one of the same gesture should be created (same gesture path but widens the motion) to minimise the chances of outputting the wrong motion gesture.
 
 
-Name: Kaisei Fukaya
+**Name: Kaisei Fukaya**
 
 ## Match between system and the real world
 •	**Requirement assessed:**
