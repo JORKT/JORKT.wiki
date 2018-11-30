@@ -17,4 +17,4 @@ SWOT Matrix
 |Bluetooth culture|Existing brands dominate conventional mouse device market|
 |VR becoming more common|VR owners want a fun interactive experience, e.g. games. As opposed to consuming promotional material|
 |Positive user reviews|Negative user reviews|
-|||Potential future recession|
+||Potential future recession|
