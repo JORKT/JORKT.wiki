@@ -21,13 +21,6 @@ View and experience gesture-controlled mouse in Virtual Reality
 **Rating:** Minor usability problem – user may already know what a gesture may do as gestures implemented will be in-line with interactions users do in the real world. 
 **Recommendation:** Users who do not know the different gesture commands (e.g. swipe up motion will generally scroll down on a page/app menu), a page of controls and gestures will be added in the menu options/help section, also different gesture tips will pop up during gameplay.
 
-
-##  Provide immediate feedback for user actions
-•	**Requirement assessed:**
-Create possible gestures and line them up with what they do in game
-**Rating:** Minor usability problem
-**Recommendation:** Will use existing gestures that users are familiar with in the real world.
-
 •	**Requirement assessed:**
 Artefact should have implemented sound
 **Rating:** Minor usability problem – users should know that an interaction has taken place.
