@@ -1,4 +1,6 @@
-Name: Joshua Pagador - My Heuristics list
+# Heuristic Analysis
+
+Name: Joshua Pagador 
 
 ## Match between system and the real world
 •	**Requirement assessed:**
