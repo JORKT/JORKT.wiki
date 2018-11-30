@@ -14,3 +14,5 @@ This page will contain all development designs and prototype examples.
 ## Methods
 Using unity Render Textures to simulate computer screen
 ![Screenshot of Unity Render Texture](https://github.com/JORKT/JORKT/blob/master/UnityRenderTextureExample.jpg)
+
+The above images show experimentation with Render Textures in Unity. This can be implemented in the final artefact, creating the appearance of device screens. This will also allow for easy manipulation of elements on screen in real time. This can be combined with gesture interaction, using motion controls and providing visual feedback to create a cohesive VR experience.
