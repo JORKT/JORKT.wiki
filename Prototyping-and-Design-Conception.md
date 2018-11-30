@@ -20,6 +20,7 @@ What the computer user interface may look like in the virtual demo. The user wil
 
 ## Storyboard
 ![Image of storyboard](https://github.com/JORKT/JORKT/blob/master/20181103_165559.jpg)
+Low fidelity prototyping - this is a storyboard to show the sequences that will happen when playing the demo. From turning on the virtual headset to putting it etc.
 
 ## Methods
 Using unity Render Textures to simulate computer screen
