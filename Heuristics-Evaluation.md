@@ -1,7 +1,7 @@
 Name: Joshua Pagador - Heuristics list
 
 ### 1 – Match between system and the real world
-•	**Requirement assessed: **
+•	**Requirement assessed:**
 UI must make sense for the user to progress
 **Rating:** Minor usability problem – icons that may not be recognisable to the user at first glance.
 **Recommendation:**
