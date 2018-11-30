@@ -28,3 +28,8 @@ Using unity Render Textures to simulate computer screen
 ![Screenshot of Unity Render Texture](https://github.com/JORKT/JORKT/blob/master/UnityRenderTextureExample.jpg)
 
 The above images show experimentation with Render Textures in Unity. This can be implemented in the final artefact, creating the appearance of device screens. This will also allow for easy manipulation of elements on screen in real time. This can be combined with gesture interaction, using motion controls and providing visual feedback to create a cohesive VR experience.
+
+Pick up functionality
+![](https://github.com/JORKT/JORKT/blob/master/UnityPickUp.jpg)
+
+The pick-up functionality prototype was also created using Unity. This involves a trigger that prompts the user with a message telling them what button to press to pick up the item. The item is then attached to the user's in-game hand. In the final artefact this may be represented with a short animation. This functionality will be important as it will provide context for the user, creating a more immersive experience. This is opposed to starting the demo with the product already in hand.
