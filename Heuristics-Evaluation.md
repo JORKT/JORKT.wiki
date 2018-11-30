@@ -19,21 +19,8 @@ View and experience gesture-controlled mouse in Virtual Reality
 **Rating:** Minor usability problem – user may already know what a gesture may do as gestures implemented will be in-line with interactions users do in the real world. 
 **Recommendation:** Users who do not know the different gesture commands (e.g. swipe up motion will generally scroll down on a page/app menu), a page of controls and gestures will be added in the menu options/help section, also different gesture tips will pop up during gameplay.
 
-## 3. Aesthetics and minimalist designs
-•	**Requirement assessed:**
-Development of a UI
-**Rating:** Major usability problem – A UI is important for a game and users usually perceive the difficulty and understanding of a game through the UI. 
-**Recommendation:** Developing a UI that is minimalistic looking yet with great aesthetics is key to the virtual reality demo. Making the GUI look simple with the use of icons that users will already know and providing simple yet effective text to match the virtual reality theme. Making the flow and interaction of the UI simple and has users not wondering where a specific option is placed under.
 
-•	**Requirement assessed:**
-Product must be 3D modelled
-**Rating:** Major usability problem
-**Recommendation:** 
-The demo will be developed in 3D as it is based on virtual reality. 3-D will add aesthetics to the game and correct colour pallets and combinations is advised for artists to make the game aesthetically pleasing to the user’s eye.
-
-
-
-# 4 - Provide immediate feedback for user actions
+# 3 - Provide immediate feedback for user actions
 •	**Requirement assessed:**
 Create possible gestures and line them up with what they do in game
 **Rating:** Minor usability problem
