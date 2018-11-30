@@ -8,6 +8,9 @@ This page will contain all development designs and prototype examples.
 ## Designs
 ![3Ds max](https://github.com/JORKT/JORKT/blob/master/2018-11-03.png)
 
+
+![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-Menu1.png)
+
 ## Storyboard
 ![Image of storyboard](https://github.com/JORKT/JORKT/blob/master/20181103_165559.jpg)
 
