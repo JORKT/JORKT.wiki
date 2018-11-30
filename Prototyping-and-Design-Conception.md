@@ -9,7 +9,7 @@ An interactive play-through of what users may experience during the demo.
 ## Designs
 ### Modelling
 ![3Ds max](https://github.com/JORKT/JORKT/blob/master/2018-11-03.png)
-3-D Modelling sing 3DS Max - Autocad. A model of the computer desk which will be placed in the virtual environment that the user will be in.
+3-D Modelling using 3DS Max - Autocad. A model of the computer desk which will be placed in the virtual environment that the user will be in.
 
 ### UI - The Menu
 ![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-Menu1.png)
