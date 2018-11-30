@@ -1,6 +1,6 @@
 # Heuristic Analysis
 
-**Name: Joshua Pagador **
+**Name: Joshua Pagador**
 
 ## Match between system and the real world
 •	**Requirement assessed:**
