@@ -1,1 +1,0 @@
-![gantt chart](https://github.com/JORKT/JORKT/blob/master/gantt%20chart.jpg)
