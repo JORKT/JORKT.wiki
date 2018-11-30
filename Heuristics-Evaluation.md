@@ -1,6 +1,6 @@
 Name: Joshua Pagador - My Heuristics list
 
-## 1. Match between system and the real world
+## Match between system and the real world
 •	**Requirement assessed:**
 UI must make sense for the user to progress
 **Rating:** Minor usability problem – icons that may not be recognisable to the user at first glance.
@@ -13,14 +13,14 @@ Provide selling points for the product
 **Recommendation:** 
 When giving the selling points of the product, information must be concise and not cluttered. Information will be provided in English (however different languages could be incorporated for different countries). The demo being virtual reality, too much clustered information is not advisable. Create small pop ups during gameplay of small selling points which can then be accessed to in detail in the menu (A detailed product page)
 
-## 2. Consistency and standards
+##  Consistency and standards
 •	**Requirement assessed:**
 View and experience gesture-controlled mouse in Virtual Reality
 **Rating:** Minor usability problem – user may already know what a gesture may do as gestures implemented will be in-line with interactions users do in the real world. 
 **Recommendation:** Users who do not know the different gesture commands (e.g. swipe up motion will generally scroll down on a page/app menu), a page of controls and gestures will be added in the menu options/help section, also different gesture tips will pop up during gameplay.
 
 
-## 3 - Provide immediate feedback for user actions
+##  Provide immediate feedback for user actions
 •	**Requirement assessed:**
 Create possible gestures and line them up with what they do in game
 **Rating:** Minor usability problem
