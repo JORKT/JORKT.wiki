@@ -39,7 +39,7 @@ Create possible gestures and line them up with what they do in game
 **Rating:** Minor usability problem
 **Recommendation:** Will use existing gestures that users are familiar with in the real world.
 
-•	Requirement assessed:
+•	**Requirement assessed:**
 Artefact should have implemented sound
 **Rating:** Minor usability problem – users should know that an interaction has taken place.
 **Recommendation:** Provide a set sound list specific to whatever interaction the user does. An alternative to sound would be a clicked indicator (when the virtual reality hand touches an interact-able object, a glow will highlight the object to indicate to the user it has been pressed)
