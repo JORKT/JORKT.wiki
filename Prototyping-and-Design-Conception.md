@@ -6,9 +6,10 @@ This page will contain all development designs and prototype examples.
 [![Screenshot of InVision Prototype](https://github.com/JORKT/JORKT/blob/master/protoThumb.jpg)](https://invis.io/PNOX1JY2QVF)
 
 ## Designs
+### Modelling
 ![3Ds max](https://github.com/JORKT/JORKT/blob/master/2018-11-03.png)
 
-
+### UI - The Menu
 ![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-Menu1.png)
 
 ## Storyboard
