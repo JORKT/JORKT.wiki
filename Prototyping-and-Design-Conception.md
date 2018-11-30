@@ -12,6 +12,9 @@ This page will contain all development designs and prototype examples.
 ### UI - The Menu
 ![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-Menu1.png)
 
+### User Interface - The Computer
+![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-demo2.4.png)
+
 ## Storyboard
 ![Image of storyboard](https://github.com/JORKT/JORKT/blob/master/20181103_165559.jpg)
 
