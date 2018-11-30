@@ -36,3 +36,32 @@ During the demo, use of virtual controller must be precise
 **Rating:** Major usability problem – slight changes in the movement of the motion may conflict with other gestures
 **Recommendation:**
 More than one of the same gesture should be created (same gesture path but widens the motion) to minimise the chances of outputting the wrong motion gesture.
+
+Name: Kaisei Fukaya
+
+## Match between system and the real world
+•	**Requirement assessed:**
+Providing selling points for the product
+**Rating:** Major usability problem – users may not gain important product information from the artefact.
+**Recommendation:**
+Pop-up information should be provided, explaining the products specifications in the real world. This could also include product pricing and where it will be available for purchase.
+
+## Provide immediate feedback for user actions
+•	**Requirement assessed:** 
+View and experience gesture-controlled mouse in Virtual Reality.
+**Rating:** Minor usability problem.
+**Recommendation:** 
+Motion controls will need to be mapped to models of hands in virtual world, which will allow gestures to be simulated with direct translation of movement.
+
+•	**Requirement assessed:** 
+Artefact should have sound
+**Rating:** Minor usability problem.
+**Recommendation:** 
+Sound will need to be triggered based on the visual context. For example, when the player picks up the product a sound could be played to provide feedback.
+
+## Clear objectives could be provided as the user is in control of the product
+•	**Requirement assessed:** 
+View and experience gesture-controlled mouse in Virtual Reality.
+**Rating:** Minor usability problem.
+**Recommendation:** 
+Clear objectives could be provided as the user is in control of the product. The game could run through the use of each gesture, with the completion of each gesture as an objective, and the final objective being to have experienced all the functions the product has.
