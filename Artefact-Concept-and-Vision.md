@@ -6,4 +6,4 @@ Previous mentioned, the device will use Bluetooth technology to connect to other
 
 --------------------------------------------------------------------------------------------------------------------------
 
-References and citations needed***edit/add more if needed
+
