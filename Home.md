@@ -1,7 +1,7 @@
 # The Finger Mouse- A VR Experience
-The finger mouse is revolutionary device that will change the concept of computer interaction. It is a device that can be worn on the hand, detecting gestures and finger movements, allowing you to carry out all your computing needs.
+The finger mouse is a revolutionary device that will change the concept of computer interaction. It is a device that can be worn on a finger, detecting gestures and finger movements, allowing users to carry out all their computing needs.
 
-The device is connected via Bluetooth and is compatible with PCs, as well as Android/IOS phones and tablets. 
+The device is connected via Bluetooth and is compatible with PCs, as well as Android/IOS phones, tablets and Smart TV. 
 
 This product is user-friendly and portable.
 
