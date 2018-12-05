@@ -11,6 +11,14 @@ An interactive play-through prototype of what users may experience during the de
 ![3Ds max](https://github.com/JORKT/JORKT/blob/master/2018-11-03.png)
 3-D Modelling using 3DS Max - Autocad. A model of the computer desk which will be placed in the virtual environment that the user will be in.
 
+### Sketches
+![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0001.jpg)
+![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0002.jpg)
+![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0003.jpg)
+![](https://github.com/JORKT/JORKT/blob/master/concept_1.JPG)
+![](https://github.com/JORKT/JORKT/blob/master/concept_2.PNG)
+![](https://github.com/JORKT/JORKT/blob/master/concept_3.PNG)
+![](https://github.com/JORKT/JORKT/blob/master/functions.JPG)
 ### UI - The Menu
 ![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-Menu1.png)
 An effective yet simplistic interface for the user to navigate through. Being virtual reality, the main focus of design was to make it less technical yet futuristic.
