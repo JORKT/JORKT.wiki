@@ -19,9 +19,11 @@ An interactive play-through prototype of what users may experience during the de
 ![](https://github.com/JORKT/JORKT/blob/master/concept_2.PNG)
 ![](https://github.com/JORKT/JORKT/blob/master/concept_3.PNG)
 ![](https://github.com/JORKT/JORKT/blob/master/functions.JPG)
+Sketches are showing first prototypes and design of the product and VR experience.
+
 ### UI - The Menu
 ![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-Menu1.png)
-An effective yet simplistic interface for the user to navigate through. Being virtual reality, the main focus of design was to make it less technical yet futuristic.
+An effective yet simplistic interface for the user to navigate through. Being virtual reality, the main focus of the design was to make it less technical yet futuristic.
 
 ### User Interface - The Computer
 ![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-demo2.4.png)
@@ -40,4 +42,4 @@ The above images show experimentation with Render Textures in Unity. This can be
 Pick up functionality
 ![](https://github.com/JORKT/JORKT/blob/master/UnityPickUp.jpg)
 
-The pick-up functionality prototype was also created using Unity. This involves a trigger that prompts the user with a message telling them what button to press to pick up the item. The item is then attached to the user's in-game hand. In the final artefact this may be represented with a short animation. This functionality will be important as it will provide context for the user, creating a more immersive experience. This is opposed to starting the demo with the product already in hand.
+The pick-up functionality prototype was also created using Unity. This involves a trigger that prompts the user with a message telling them what button to press to pick up the item. The item is then attached to the user's in-game hand. In the final artefact, this may be represented with a short animation. This functionality will be important as it will provide context for the user, creating a more immersive experience. This is opposed to starting the demo with the product already in hand.
