@@ -5,30 +5,40 @@
 ## Match between system and the real world
 •	**Requirement assessed:**
 UI must make sense for the user to progress
+
 **Rating:** Minor usability problem – icons that may not be recognisable to the user at first glance.
+
 **Recommendation:**
 Additional text added of what the icon is next or below it so that users know what the interaction will lead to
 
 •	**Requirement assessed:** 
 Provide selling points for the product
+
 **Rating:** Minor usability problem – pinpoint the selling points of the product rather than providing full detailed information during demo.
+
 **Recommendation:** 
 When giving the selling points of the product, information must be concise and not cluttered. Information will be provided in English (however different languages could be incorporated for different countries). The demo being virtual reality, too much clustered information is not advisable. Create small pop ups during gameplay of small selling points which can then be accessed to in detail in the menu (A detailed product page)
 
 ##  Consistency and standards
 •	**Requirement assessed:**
 View and experience gesture-controlled mouse in Virtual Reality
+
 **Rating:** Minor usability problem – user may already know what a gesture may do as gestures implemented will be in-line with interactions users do in the real world. 
+
 **Recommendation:** Users who do not know the different gesture commands (e.g. swipe up motion will generally scroll down on a page/app menu), a page of controls and gestures will be added in the menu options/help section, also different gesture tips will pop up during gameplay.
 
 •	**Requirement assessed:**
 Artefact should have implemented sound
+
 **Rating:** Minor usability problem – users should know that an interaction has taken place.
+
 **Recommendation:** Provide a set sound list specific to whatever interaction the user does. An alternative to sound would be a clicked indicator (when the virtual reality hand touches an interact-able object, a glow will highlight the object to indicate to the user it has been pressed)
 
 •	**Requirement assessed:**
 During the demo, use of virtual controller must be precise
+
 **Rating:** Major usability problem – slight changes in the movement of the motion may conflict with other gestures
+
 **Recommendation:**
 More than one of the same gesture should be created (same gesture path but widens the motion) to minimise the chances of outputting the wrong motion gesture.
 
@@ -38,26 +48,45 @@ More than one of the same gesture should be created (same gesture path but widen
 ## Match between system and the real world
 •	**Requirement assessed:**
 Providing selling points for the product
+
 **Rating:** Major usability problem – users may not gain important product information from the artefact.
+
 **Recommendation:**
 Pop-up information should be provided, explaining the products specifications in the real world. This could also include product pricing and where it will be available for purchase.
 
 ## Provide immediate feedback for user actions
 •	**Requirement assessed:** 
 View and experience gesture-controlled mouse in Virtual Reality.
+
 **Rating:** Minor usability problem.
+
 **Recommendation:** 
 Motion controls will need to be mapped to models of hands in virtual world, which will allow gestures to be simulated with direct translation of movement.
 
 •	**Requirement assessed:** 
 Artefact should have sound
+
 **Rating:** Minor usability problem.
+
 **Recommendation:** 
 Sound will need to be triggered based on the visual context. For example, when the player picks up the product a sound could be played to provide feedback.
 
 ## Clear objectives could be provided as the user is in control of the product
 •	**Requirement assessed:** 
 View and experience gesture-controlled mouse in Virtual Reality.
+
 **Rating:** Minor usability problem.
+
 **Recommendation:** 
 Clear objectives could be provided as the user is in control of the product. The game could run through the use of each gesture, with the completion of each gesture as an objective, and the final objective being to have experienced all the functions the product has.
+
+## Recognition rather than recall
+
+•	**Requirement assessed:** 
+View and experience gesture-controlled mouse in Virtual Reality.
+
+**Rating:**
+Major usability problem.
+
+**Recommendation:**
+Information on how to perform each gesture will need to be available at all times so that the user doesn’t get stuck.
