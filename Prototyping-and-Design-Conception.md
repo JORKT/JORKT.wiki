@@ -13,11 +13,11 @@ An interactive play-through prototype of what users may experience during the de
 
 ### Sketches
 ![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0001.jpg)
- Designer: Romain Suki)
+ (Designer: Romain Suki)
 ![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0002.jpg)
- Designer: Romain Suki)
+ (Designer: Romain Suki)
 ![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0003.jpg)
- Designer: Romain Suki)
+ (Designer: Romain Suki)
 ![](https://github.com/JORKT/JORKT/blob/master/concept_1.JPG)
 ![](https://github.com/JORKT/JORKT/blob/master/concept_2.PNG)
 ![](https://github.com/JORKT/JORKT/blob/master/concept_3.PNG)
