@@ -1,3 +1,17 @@
+# Heuristic Evaluation
+Additionally, a heuristic evaluation was carried out to establish what requirements have been overlooked so far in the project and how to bring the design of the product back in line with specifications outlined at the start of the project. Below is a link to the project wiki page where the evaluation can be found.
+
+https://github.com/JORKT/JORKT/wiki/Heuristics-Evaluation
+
+The heuristics used have been compiled from Jakob Nielsen’s 10 Usability Heuristics for User Interface Design (2004) and Using Heuristics to Evaluate the Playability of Games (1995) and consist of the following:
+
+1.	Match between system and the real world.
+2.	Consistency and standards.
+3.	Provide immediate feedback for user actions.
+4.	Provide clear goals (or objectives).
+5.	Recognition rather than recall.
+6.	Aesthetic and minimalist design.
+
 # Heuristic Analysis
 
 **Name: Joshua Pagador**
