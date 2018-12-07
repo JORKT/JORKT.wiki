@@ -13,13 +13,16 @@ An interactive play-through prototype of what users may experience during the de
 
 ### Sketches
 ![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0001.jpg)
+ Designer: Romain Suki)
 ![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0002.jpg)
+ Designer: Romain Suki)
 ![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0003.jpg)
+ Designer: Romain Suki)
 ![](https://github.com/JORKT/JORKT/blob/master/concept_1.JPG)
 ![](https://github.com/JORKT/JORKT/blob/master/concept_2.PNG)
 ![](https://github.com/JORKT/JORKT/blob/master/concept_3.PNG)
 ![](https://github.com/JORKT/JORKT/blob/master/functions.JPG)
-Sketches are showing first prototypes and design of the product and VR experience. (Artist: Tomas Tatol & Designer: Romain Suki)
+Sketches are showing first prototypes and design of the product and VR experience. (Artist: Tomas Tatol)
 
 ### UI - The Menu
 ![](https://github.com/JORKT/JORKT/blob/master/VR-GUI-Menu1.png)
