@@ -1,6 +1,6 @@
 ![Gantt chart](https://github.com/JORKT/JORKT/blob/master/gantt%20chart.jpg)
 
-* The Gantt chart shows what we are going to do and when it will happen:
+The Gantt chart shows what we are going to do and when it will happen:
 
 * UI designs: user interface will be made by the designers.
 
