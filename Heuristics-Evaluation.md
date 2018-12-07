@@ -113,10 +113,27 @@ Information on how to perform each gesture will need to be available at all time
 #  Aesthetic and Minimalist design
 
 * **Requirement assessed:**
-The set design should be something aesthetically pleasing and minimalist.** 
+The set design should be something aesthetically pleasing and minimalist.
 
 * **Rating:**
  This is a major usability problem- because if the set design is cluttered or something getting in the way of the user experience this could cause a problem. 
 
 * **Recommendation:**
 This can be done by making sure the set has good aesthetic design and minimalist design so that users don't get annoyed by anything on screen
+
+--------------------------------------------------------------------------------------------------------------------------
+
+**Name: Romain Suki **
+
+**Provide immediate feedback for user actions**
+
+* **Requirement assessed:**
+Have VR representation using motion controls
+
+**Rating:**
+Minor Usability problem - The feedback for user actions should be tied in with the systems interface and hardware controls having an intuitive design and navigation through appropriate feedback within a reasonable time informing the user on what’s going on. 
+
+**Recommendation:**
+So, in this case when the user enters the VR simulation, he might not be directly at the desk, so we may have an arrow show up pointing to the desk along with some footsteps making a clear indication that the user needs to go there.
+When at the desk, an imitation of putting the product on may be show in low opacity on a loop showing the user an arm actively moving and putting the Finger mouse on making the user follow suite, when this is completed a green tick or an audio queue could sound distinctly letting the user know that the right action has been made. The feedback is prompt, meaningful and perceivable making it obvious that the action was detected simplifying the users experience.
+Another option could be haptic feedback, when the user completes the action correctly and vibration could happen and if otherwise remain normal.
