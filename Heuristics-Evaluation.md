@@ -42,6 +42,7 @@ During the demo, use of virtual controller must be precise
 **Recommendation:**
 More than one of the same gesture should be created (same gesture path but widens the motion) to minimise the chances of outputting the wrong motion gesture.
 
+--------------------------------------------------------------------------------------------------------------------------
 
 **Name: Kaisei Fukaya**
 
@@ -91,7 +92,9 @@ Major usability problem.
 **Recommendation:**
 Information on how to perform each gesture will need to be available at all times so that the user doesn’t get stuck.
 
-Name: Omar Siddique
+--------------------------------------------------------------------------------------------------------------------------
+
+**Name: Omar Siddique**
 
 #  Aesthetic and Minimalist design
 
