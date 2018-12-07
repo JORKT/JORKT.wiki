@@ -11,6 +11,9 @@ An interactive play-through prototype of what users may experience during the de
 ![3Ds max](https://github.com/JORKT/JORKT/blob/master/2018-11-03.png)
 3-D Modelling using 3DS Max - Autocad. A model of the computer desk which will be placed in the virtual environment that the user will be in. (Developer: Omar Siddique)
 
+https://github.com/JORKT/JORKT/blob/master/FingermonseOnSALE.jpg
+Concept of what the user may see at when interacting with the virtual computer screen. (Designer: Romain Suki)
+
 ### Sketches
 ![](https://github.com/JORKT/JORKT/blob/master/IMG_20181201_0001.jpg)
  (Designer: Romain Suki)
