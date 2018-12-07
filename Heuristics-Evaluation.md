@@ -123,9 +123,12 @@ This can be done by making sure the set has good aesthetic design and minimalist
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**Name: Romain Suki **
+**Name: Romain Suki:**
 
 **Provide immediate feedback for user actions**
+
+User may not instantly know what motion needs to be done
+VR Representation – The VR motion controls should be evident in what needs to be done to achieve or access a function, this can be done witch simple icons or animations that display what action needs to be done, for example if the user needs to swipe to the left or shake a hand icon would appear imitating the action indicating to the user to imitate it.
 
 * **Requirement assessed:**
 Have VR representation using motion controls
