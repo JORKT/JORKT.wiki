@@ -18,4 +18,4 @@
 * Movement - Kaisei
 
 ### **Unity**:
-* Setting up the scene - Josh Romain
+* Setting up the scene - Josh / Romain
