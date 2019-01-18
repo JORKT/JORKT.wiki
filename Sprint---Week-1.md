@@ -1,6 +1,6 @@
-**## Date**: 18/1/2019 - 25/1/2019
+## **Date**: 18/1/2019 - 25/1/2019
 
-## Sprint Backlog:
+## **Sprint Backlog**:
 
 ### **Modelling(3DS Max)**:
 * Computer / Monitor - Omar
