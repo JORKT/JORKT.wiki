@@ -27,12 +27,12 @@
 Sprint Review - Report on what has been done and how: 
 
 •	All major model has been completed 
--	Computer 
--	Shelves
--	Bed
--	Desk / shelves
--	Bedside table
--	Smart TV
+> Computer 
+> Shelves
+> Bed
+> Desk / shelves
+> Bedside table
+> Smart TV
 All models have been done on 3DS Max and have been imported to Unity. Models were built using box modelling, lofting. Box modelling uses tools using vertices; extruding polygons and bevelling maps. 
 
 •	Menu has been created to access the scene; menu framework is built so that artists can build upon it using their own sprites. The menu was created using Unity; using canvas’ and event triggers to show the buttons.  Temporary sprites were created by designers and are subject to change. 
