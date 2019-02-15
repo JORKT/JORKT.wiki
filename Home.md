@@ -23,5 +23,3 @@ We are developing a Virtual Reality experience promoting the finger mouse. In wh
 [Link](https://streamable.com/o1nbi) and download to the Unity Demo:
 https://drive.google.com/file/d/19Os9m6LNT1ZUDr8DG1rcplIgj1BMkoci/view?usp=sharing
 
-<div style="width:100%;height:0px;position:relative;padding-bottom:56.250%;"><iframe src="https://streamable.com/s/o1nbi/qrrmwy" frameborder="0" width="100%" height="100%" allowfullscreen style="width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;"></iframe></div>
-
