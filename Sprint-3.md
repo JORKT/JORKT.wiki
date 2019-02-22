@@ -18,3 +18,19 @@
 
 ## **Sprint review**
 
+**Additional models created:**
+- Posters
+
+**VR implementation is in progress.**
+ - HTC Vive camera and motion control input has been set up to allow for movement around the scene. Object interaction is partially developed.
+
+
+
+**Menus have been updated:**
+- The menus and UI have been updated to have larger more readable text.
+- A pause menu has been implemented with buttons to resume and exit the program, as well as a controls section and a button to take the user back to the main menu. 
+
+* The smart TV can now be paused/played via UI.
+
+* The paint program has been moved to the next sprint backlog. This is due to development on the VR aspect taking priority.
+
