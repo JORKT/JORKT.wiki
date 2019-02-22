@@ -19,7 +19,10 @@
 ## **Sprint review**
 
 **Additional models created:**
-- Posters
+- Poster
+- Flower Vase
+
+Monitor buttons have been texture mapped.
 
 **VR implementation is in progress.**
  - HTC Vive camera and motion control input has been set up to allow for movement around the scene. Object interaction is partially developed.
